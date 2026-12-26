@@ -15,6 +15,19 @@
       "checksum": "549776491bfec7a3f33c29f86030a6b28b1b7ac2c74c64780884e504baca7a66"
     },
     {
+      "id": "kstuff",
+      "name": "ElKerninoStuff",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/NeoHBz/ps5jb-sources/releases/download/kstuff-mirror/kstuff.elf",
+      "source": "https://github.com/NeoHBz/kstuff-ng-14.xx/releases",
+      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.4/kstuff.elf",
+      "description": "Kernel/shell patches enabling FPKG and fake-signed executable installs (FW 14.00-14.42; verified mainly on 14.23)",
+      "last_update": "2026-12-26",
+      "version": "v0.1.4",
+      "category": "Installers & Mounters",
+      "checksum": "f8bcdcb34d06631cdc307df6a4b5aab83c09bb1fc6eb839470f4ddfbea02f4d9"
+    },
+    {
       "id": "elnino-autoloader",
       "name": "elnino-autoloader",
       "source": "https://github.com/NeoHBz/elnino-autoloader/tree/main",
