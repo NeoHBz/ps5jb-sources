@@ -28,6 +28,19 @@
       "checksum": "f8bcdcb34d06631cdc307df6a4b5aab83c09bb1fc6eb839470f4ddfbea02f4d9"
     },
     {
+      "id": "shadowmountplus",
+      "name": "ShadowMountPlus",
+      "filename": "shadowmountplus.elf",
+      "url": "https://github.com/NeoHBz/ps5jb-sources/releases/download/shadowmountplus-mirror/shadowmountplus.elf",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
+      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/latest/download/shadowmountplus.elf",
+      "description": "Mounts fake-signed/backup game dumps so they run without re-signing (kstuff-era replacement for the old MountSD/ShadowMount tools)",
+      "last_update": "2026-12-26",
+      "version": "1.17beta13b",
+      "category": "Installers & Mounters",
+      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e"
+    },
+    {
       "id": "elnino-autoloader",
       "name": "elnino-autoloader",
       "source": "https://github.com/NeoHBz/elnino-autoloader/tree/main",
