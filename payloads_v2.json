@@ -1,0 +1,39 @@
+{
+  "name": "NeoHBz PS5 Sources",
+  "payloads": [
+    {
+      "id": "klogsrv",
+      "name": "klogsrv",
+      "filename": "klogsrv-ps5.elf",
+      "url": "https://github.com/NeoHBz/klogsrv/releases/download/v0.9-fw14.40/klogsrv-ps5.elf",
+      "source": "https://github.com/NeoHBz/klogsrv/releases",
+      "source_direct": "https://github.com/NeoHBz/klogsrv/releases/download/v0.9-fw14.40/klogsrv-ps5.elf",
+      "description": "A simple socket server that redirects /dev/klog to sockets connected on port 3232 (rebuilt for FW 14.40)",
+      "last_update": "2026-12-25",
+      "version": "v0.9-fw14.40",
+      "category": "Monitoring & Debugging",
+      "checksum": "549776491bfec7a3f33c29f86030a6b28b1b7ac2c74c64780884e504baca7a66"
+    },
+    {
+      "id": "alembic",
+      "name": "Alembic",
+      "filename": "alembic-v0.8.5-fw14.40.elf",
+      "url": "https://github.com/NeoHBz/Alembic/releases/download/v0.8.5-fw14.40/alembic-v0.8.5-fw14.40.elf",
+      "source": "https://github.com/NeoHBz/Alembic/releases",
+      "source_direct": "https://github.com/NeoHBz/Alembic/releases/download/v0.8.5-fw14.40/alembic-v0.8.5-fw14.40.elf",
+      "description": "Converts PS5 and PS4 packages and game dumps between image formats, web page on port 5940 (rebuilt for FW 14.40; conversions and dumping untested)",
+      "last_update": "2026-12-25",
+      "version": "v0.8.5-fw14.40",
+      "category": "Files & Saves",
+      "checksum": "2b1dc641c120f48924a886395130dbdabed65b7b1ab9fa1d680e4761ca7814fe"
+    },
+    {
+      "id": "elnino-autoloader",
+      "name": "elnino-autoloader",
+      "source": "https://github.com/NeoHBz/elnino-autoloader/tree/main",
+      "description": "Offline ElNino WebKit autoloader installer (FW 14.00-14.42). Source only, no release yet",
+      "last_update": "2026-12-26",
+      "category": "Loaders"
+    }
+  ]
+}
